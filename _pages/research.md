@@ -54,3 +54,55 @@ For further details of my research, please refer to my
 
 I welcome discussions with researchers and students interested
 in these research areas.
+
+---
+
+## Research Themes
+
+### Nonlinear Aeroelasticity
+
+- Nonlinear dynamics of aeroelastic systems.
+- Stability, bifurcations and flow-induced instabilities.
+- Application of complex network theory to aeroelastic systems.
+
+### Fluid–Structure Interactions
+
+- Vortex-induced vibrations.
+- Interaction between fluid flows and flexible structures.
+- Influence of structural elasticity on turbulent flows.
+
+### Stochastic Dynamics
+
+- Influence of stochastic fluctuations on fluid–structure interactions.
+- Frequency characteristics and phase dynamics.
+- Coherence resonance in nonlinear aeroelastic systems.
+
+### Complex Fluids and Turbulence
+
+- Dynamics of fibres dispersed in viscoelastic turbulent flows.
+- Interaction between dispersed fibres and turbulence.
+- Influence of wall elasticity on turbulent channel flows.
+
+---
+
+## Research Methodologies
+
+- Computational fluid dynamics
+- Direct numerical simulations
+- Nonlinear dynamical systems
+- Stochastic modelling
+- Complex network analysis
+
+---
+
+## Research Collaborations
+
+I am interested in collaborative research in fluid–structure interactions,
+nonlinear dynamics, aeroelasticity and complex fluid flows.
+
+For further information, explore my:
+
+- [Publications](/publications/)
+- [Research Group](/research-group/)
+- [Research Opportunities](/opportunities/)
+- [Contact](/contact/)
