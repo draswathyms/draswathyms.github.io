@@ -23,7 +23,7 @@ repository               : "draswathyms/draswathyms.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "aswathy-linkedin.jpeg"
   name             : "Aswathy MS"
   pronouns         : # example: "she/her"  
   bio              : "Fluid Mechanics | Fluid Structure Interaction | Non-linear Dynamics"
