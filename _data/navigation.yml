@@ -19,17 +19,20 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Teaching"
+    url: /teaching/
+
   - title: "Conferences"
     url: /talks/
-
-  - title: "Activities"
-    url: /activities/
 
   - title: "Research Group"
     url: /research-group/
 
   - title: "Opportunities"
     url: /opportunities/
+
+  - title: "CV"
+    url: /cv/
 
   - title: "Contact"
     url: /contact/
