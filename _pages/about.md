@@ -6,7 +6,26 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<div style="text-align:center;">
 
+  <img src="/images/FIV_cylindre.gif"
+       alt="Flow-induced vibrations of a cylinder"
+       style="width:100%; max-width:450px;">
+
+  <p style="font-size:0.9em;">
+    Flow-induced vibrations of a cylinder
+  </p>
+
+  <p style="font-size:0.7em;">
+    Credit: A. Placzek (Aphex82),
+    <a href="https://commons.wikimedia.org/wiki/File:FIV_cylindre.gif">Wikimedia Commons</a>,
+    <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+    Unmodified.
+  </p>
+
+</div>
+
+<hr>
 Welcome to my academic website!
 
 I am Aswathy M S, an Assistant Professor in the Department of
